@@ -1,0 +1,7 @@
+{
+  "name": "Altyn-Tili: Russian & Kyrgyz Tutor for Kids",
+  "description": "An interactive, AI-powered platform helping kids maintain their Russian and Kyrgyz language heritage through game-based lessons and emotional AI connections.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
